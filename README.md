@@ -1,7 +1,7 @@
 Web Developer
 --------------------------
 
-Application Support Specialist. Learning Web Application Development using React and Next.js. Bachelors in Science, Computer Science.
+Application Support Specialist. Bachelors in Science, Computer Science Northeastern Illinois University
 
 * 🌍  Greater Milwaukee, WI, USA
 * 🖥️   [My Portfolio](http://john-portfolio-ec8953.netlify.app/)
