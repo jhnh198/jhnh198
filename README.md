@@ -3,10 +3,6 @@ Web Developer
 
 Application Support Specialist. Bachelors in Science, Computer Science Northeastern Illinois University
 
-* 🌍  Greater Milwaukee, WI, USA
-* 🖥️   [My Portfolio](http://john-portfolio-ec8953.netlify.app/)
-* ✉️  Contact me [jhnh198@gmail.com](mailto:jhnh198@gmail.com)
-* 🤝  Open to collaborating on Language learning, AI, game dev and more
 
 ### Skills
 
