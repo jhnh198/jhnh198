@@ -21,6 +21,3 @@ Application Support Specialist. Bachelors in Science, Computer Science Northeast
 ### Socials
 
 <p align="left"> <a href="https://www.github.com/jhnh198" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" width="32" height="32" /></a> <a href="https://www.linkedin.com/in/john-h-3361297a/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin.svg" width="32" height="32" /></a></p>
-### Support Me
-
-<a href="https://www.buymeacoffee.com/jhnh198D"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" width="200" /></a>
